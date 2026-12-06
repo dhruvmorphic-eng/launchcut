@@ -1,0 +1,1576 @@
+{
+  "url": "https://www.anthropic.com/",
+  "origin": "https://www.anthropic.com",
+  "title": "Home \\ Anthropic",
+  "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+  "siteName": "",
+  "bodyBackground": "rgb(250, 249, 245)",
+  "bodyColor": "rgb(20, 20, 19)",
+  "fonts": {
+    "heading": "anthropicSerif, \"anthropicSerif Fallback\", serif",
+    "body": "anthropicSans, \"anthropicSans Fallback\", sans-serif"
+  },
+  "colors": [
+    {
+      "color": "rgb(250, 249, 245)",
+      "weight": 6893242
+    },
+    {
+      "color": "rgb(20, 20, 19)",
+      "weight": 3272122
+    },
+    {
+      "color": "rgb(245, 244, 237)",
+      "weight": 1682017
+    },
+    {
+      "color": "rgb(232, 230, 220)",
+      "weight": 59832
+    },
+    {
+      "color": "rgb(48, 48, 46)",
+      "weight": 43595
+    },
+    {
+      "color": "rgb(94, 93, 89)",
+      "weight": 12161
+    },
+    {
+      "color": "rgb(135, 134, 127)",
+      "weight": 6311
+    },
+    {
+      "color": "rgb(176, 174, 165)",
+      "weight": 5870
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "Cookie settings",
+      "box": {
+        "x": 1505,
+        "y": 823,
+        "w": 374,
+        "h": 22
+      },
+      "selector": "#_r_0_"
+    },
+    {
+      "tag": "h1",
+      "text": "AI research and products that put safety at the frontier. AI will have a vast impact on the world. Anthropic is a public benefit corporation dedicated to securi",
+      "box": {
+        "x": 80,
+        "y": 132,
+        "w": 1760,
+        "h": 180
+      },
+      "selector": "body > main > article > section:nth-of-type(1) > div > h1"
+    },
+    {
+      "tag": "h2",
+      "text": " Claude Fable 5.2 and Mythos 5.2",
+      "box": {
+        "x": 524,
+        "y": 656,
+        "w": 872,
+        "h": 160
+      },
+      "selector": "body > main > article > section:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > h2"
+    },
+    {
+      "tag": "h3",
+      "text": "Introducing Fable 5.2 and Mythos 5.2",
+      "box": {
+        "x": 112,
+        "y": 1448,
+        "w": 512,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(1) > div > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Introducing Claude Opus 5.5",
+      "box": {
+        "x": 704,
+        "y": 1448,
+        "w": 512,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(2) > div > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Introducing Claude Sonnet 5.5",
+      "box": {
+        "x": 1296,
+        "y": 1448,
+        "w": 512,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(3) > div > h3"
+    },
+    {
+      "tag": "h2",
+      "text": "Learn more Learn more",
+      "box": {
+        "x": 80,
+        "y": 1886,
+        "w": 1760,
+        "h": 54
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > h2"
+    },
+    {
+      "tag": "h3",
+      "text": "The Anthropic Institute",
+      "box": {
+        "x": 80,
+        "y": 2559,
+        "w": 428,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > article > a > div:nth-of-type(2) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Claude's Constitution",
+      "box": {
+        "x": 524,
+        "y": 2559,
+        "w": 428,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(2) > article > a > div:nth-of-type(2) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Responsible scaling policy",
+      "box": {
+        "x": 968,
+        "y": 2559,
+        "w": 428,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(3) > article > a > div:nth-of-type(2) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Core views on AI safety",
+      "box": {
+        "x": 1412,
+        "y": 2559,
+        "w": 428,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(4) > article > a > div:nth-of-type(2) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Research",
+      "box": {
+        "x": 524,
+        "y": 2810,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Policy",
+      "box": {
+        "x": 524,
+        "y": 2862,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Commitments",
+      "box": {
+        "x": 524,
+        "y": 2914,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Company",
+      "box": {
+        "x": 524,
+        "y": 2966,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Products",
+      "box": {
+        "x": 524,
+        "y": 3018,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Models",
+      "box": {
+        "x": 524,
+        "y": 3070,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(6) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Solutions",
+      "box": {
+        "x": 524,
+        "y": 3122,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(7) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Help and security",
+      "box": {
+        "x": 524,
+        "y": 3174,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(8) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Terms and policies",
+      "box": {
+        "x": 524,
+        "y": 3226,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(9) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Our mission",
+      "box": {
+        "x": 1560,
+        "y": 2810,
+        "w": 280,
+        "h": 20
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(3) > section:nth-of-type(1) > h3"
+    },
+    {
+      "tag": "h3",
+      "text": "Log in",
+      "box": {
+        "x": 1560,
+        "y": 2942,
+        "w": 280,
+        "h": 20
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(3) > section:nth-of-type(2) > h3"
+    }
+  ],
+  "interactive": [
+    {
+      "tag": "a",
+      "text": "News",
+      "href": "/news",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 80,
+        "y": 28,
+        "w": 69,
+        "h": 28
+      },
+      "selector": "body > header > nav > div:nth-of-type(1) > div > div > a"
+    },
+    {
+      "tag": "button",
+      "text": "Research",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 157,
+        "y": 28,
+        "w": 109,
+        "h": 28
+      },
+      "selector": "#base-ui-_R_6lqlkcnnb_"
+    },
+    {
+      "tag": "button",
+      "text": "Policy",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 274,
+        "y": 28,
+        "w": 87,
+        "h": 28
+      },
+      "selector": "#base-ui-_R_6nqlkcnnb_"
+    },
+    {
+      "tag": "button",
+      "text": "Commitments",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 369,
+        "y": 28,
+        "w": 139,
+        "h": 28
+      },
+      "selector": "#base-ui-_R_6pqlkcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Anthropic",
+      "href": "/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 875,
+        "y": 30,
+        "w": 170,
+        "h": 24
+      },
+      "selector": "body > header > nav > div:nth-of-type(2) > a"
+    },
+    {
+      "tag": "button",
+      "text": "Company",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1534,
+        "y": 28,
+        "w": 110,
+        "h": 28
+      },
+      "selector": "#base-ui-_R_dlelkcnnb_"
+    },
+    {
+      "tag": "button",
+      "text": "Try Claude",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1651,
+        "y": 28,
+        "w": 117,
+        "h": 28
+      },
+      "selector": "#base-ui-_R_dpelkcnnb_"
+    },
+    {
+      "tag": "input",
+      "text": "Search",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1412,
+        "y": 27,
+        "w": 356,
+        "h": 30
+      },
+      "selector": "#base-ui-_R_aelkcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Search",
+      "href": "/search",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1776,
+        "y": 28,
+        "w": 28,
+        "h": 28
+      },
+      "selector": "body > header > nav > div:nth-of-type(3) > div > div:nth-of-type(2) > a"
+    },
+    {
+      "tag": "button",
+      "text": "Open menu",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1812,
+        "y": 28,
+        "w": 28,
+        "h": 28
+      },
+      "selector": "body > header > nav > div:nth-of-type(3) > div > div:nth-of-type(2) > button"
+    },
+    {
+      "tag": "a",
+      "text": "here",
+      "href": "https://www.anthropic.com/legal/cookies",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1773,
+        "y": 922,
+        "w": 32,
+        "h": 19
+      },
+      "selector": "body > div:nth-of-type(2) > div > div > p > a"
+    },
+    {
+      "tag": "button",
+      "text": "Customize cookie settings",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1505,
+        "y": 959,
+        "w": 374,
+        "h": 36
+      },
+      "selector": "body > div:nth-of-type(2) > div > div > div > button:nth-of-type(1)"
+    },
+    {
+      "tag": "button",
+      "text": "Reject all cookies",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1505,
+        "y": 1003,
+        "w": 183,
+        "h": 36
+      },
+      "selector": "body > div:nth-of-type(2) > div > div > div > button:nth-of-type(2)"
+    },
+    {
+      "tag": "button",
+      "text": "Accept all cookies",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1696,
+        "y": 1003,
+        "w": 183,
+        "h": 36
+      },
+      "selector": "body > div:nth-of-type(2) > div > div > div > button:nth-of-type(3)"
+    },
+    {
+      "tag": "a",
+      "text": "Read more",
+      "href": "/claude-fable-and-mythos-5-2",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 818,
+        "y": 1000,
+        "w": 136,
+        "h": 36
+      },
+      "selector": "body > main > article > section:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "Try Claude",
+      "href": "https://claude.ai/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 966,
+        "y": 1000,
+        "w": 136,
+        "h": 36
+      },
+      "selector": "body > main > article > section:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+    },
+    {
+      "tag": "button",
+      "text": "Pause video",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1794,
+        "y": 1236,
+        "w": 36,
+        "h": 36
+      },
+      "selector": "body > main > article > section:nth-of-type(2) > div > div > div > button"
+    },
+    {
+      "tag": "button",
+      "text": "Related to Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 112,
+        "y": 1414,
+        "w": 36,
+        "h": 18
+      },
+      "selector": "#base-ui-_R_1t5d75fiv9kcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Announcements",
+      "href": "/news/announcements",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 164,
+        "y": 1414,
+        "w": 103,
+        "h": 16
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(1) > header > p > a"
+    },
+    {
+      "tag": "a",
+      "text": "Introducing Fable 5.2 and Mythos 5.2",
+      "href": "/claude-fable-and-mythos-5-2",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 112,
+        "y": 1447,
+        "w": 395,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(1) > div > h3 > a"
+    },
+    {
+      "tag": "a",
+      "text": "Fable",
+      "href": "/claude/fable",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 474,
+        "y": 1643,
+        "w": 58,
+        "h": 23
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(1) > dl > div:nth-of-type(2) > dd > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "Mythos",
+      "href": "/claude/mythos",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 548,
+        "y": 1643,
+        "w": 74,
+        "h": 23
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(1) > dl > div:nth-of-type(2) > dd > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "View",
+      "href": "/claude-fable-5-2-mythos-5-2-system-card",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 566,
+        "y": 1694,
+        "w": 56,
+        "h": 23
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(1) > dl > div:nth-of-type(3) > dd > a"
+    },
+    {
+      "tag": "a",
+      "text": "Read announcement",
+      "href": "/claude-fable-and-mythos-5-2",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 112,
+        "y": 1738,
+        "w": 512,
+        "h": 36
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(1) > a"
+    },
+    {
+      "tag": "button",
+      "text": "Related to Introducing Claude Opus 5.5",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 704,
+        "y": 1414,
+        "w": 36,
+        "h": 18
+      },
+      "selector": "#base-ui-_R_1t6d75fiv9kcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Announcements",
+      "href": "/news/announcements",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 756,
+        "y": 1414,
+        "w": 103,
+        "h": 16
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(2) > header > p > a"
+    },
+    {
+      "tag": "a",
+      "text": "Introducing Claude Opus 5.5",
+      "href": "/claude-opus-5-5",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 704,
+        "y": 1447,
+        "w": 305,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(2) > div > h3 > a"
+    },
+    {
+      "tag": "a",
+      "text": "Opus",
+      "href": "/claude/opus",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1156,
+        "y": 1643,
+        "w": 58,
+        "h": 23
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(2) > dl > div:nth-of-type(2) > dd > a"
+    },
+    {
+      "tag": "a",
+      "text": "View",
+      "href": "/document/claude-opus-5-5-system-card",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1158,
+        "y": 1694,
+        "w": 56,
+        "h": 23
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(2) > dl > div:nth-of-type(3) > dd > a"
+    },
+    {
+      "tag": "a",
+      "text": "Read announcement",
+      "href": "/claude-opus-5-5",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 704,
+        "y": 1738,
+        "w": 512,
+        "h": 36
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(2) > a"
+    },
+    {
+      "tag": "button",
+      "text": "Related to Introducing Claude Sonnet 5.5",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1296,
+        "y": 1414,
+        "w": 36,
+        "h": 18
+      },
+      "selector": "#base-ui-_R_1t7d75fiv9kcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Announcements",
+      "href": "/news/announcements",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1348,
+        "y": 1414,
+        "w": 103,
+        "h": 16
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(3) > header > p > a"
+    },
+    {
+      "tag": "a",
+      "text": "Introducing Claude Sonnet 5.5",
+      "href": "/claude-sonnet-5-5",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1296,
+        "y": 1447,
+        "w": 325,
+        "h": 28
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(3) > div > h3 > a"
+    },
+    {
+      "tag": "a",
+      "text": "Sonnet",
+      "href": "/claude/sonnet",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1736,
+        "y": 1643,
+        "w": 70,
+        "h": 23
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(3) > dl > div:nth-of-type(2) > dd > a"
+    },
+    {
+      "tag": "a",
+      "text": "View",
+      "href": "/document/claude-sonnet-5-5-system-card",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1750,
+        "y": 1694,
+        "w": 56,
+        "h": 23
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(3) > dl > div:nth-of-type(3) > dd > a"
+    },
+    {
+      "tag": "a",
+      "text": "Read announcement",
+      "href": "/claude-sonnet-5-5",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1296,
+        "y": 1738,
+        "w": 512,
+        "h": 36
+      },
+      "selector": "body > main > article > section:nth-of-type(3) > div > div > article:nth-of-type(3) > a"
+    },
+    {
+      "tag": "button",
+      "text": "Related to The Anthropic Institute",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 80,
+        "y": 1974,
+        "w": 36,
+        "h": 18
+      },
+      "selector": "#base-ui-_R_1t9d95fiv9kcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Institute",
+      "href": "/search?topic=institute",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 132,
+        "y": 1974,
+        "w": 53,
+        "h": 16
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > article > header > p > a"
+    },
+    {
+      "tag": "a",
+      "text": "The Anthropic Institute Our effort to confront the most significant challenges that powerful AI will pose to our societies.",
+      "href": "/institute",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 80,
+        "y": 2008,
+        "w": 428,
+        "h": 627
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(1) > article > a"
+    },
+    {
+      "tag": "button",
+      "text": "Related to Claude's Constitution",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 1974,
+        "w": 36,
+        "h": 18
+      },
+      "selector": "#base-ui-_R_1tad95fiv9kcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Alignment",
+      "href": "/research/team/alignment",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 576,
+        "y": 1974,
+        "w": 64,
+        "h": 16
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(2) > article > header > p > a"
+    },
+    {
+      "tag": "a",
+      "text": "Claude's Constitution A detailed description of our vision for Claude’s values and behavior.",
+      "href": "/constitution",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 2008,
+        "w": 428,
+        "h": 607
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(2) > article > a"
+    },
+    {
+      "tag": "button",
+      "text": "Related to Responsible Scaling Policy",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 968,
+        "y": 1974,
+        "w": 36,
+        "h": 18
+      },
+      "selector": "#base-ui-_R_1tbd95fiv9kcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Responsible Scaling Policy",
+      "href": "/search?topic=responsible-scaling-policy",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1020,
+        "y": 1974,
+        "w": 164,
+        "h": 16
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(3) > article > header > p > a"
+    },
+    {
+      "tag": "a",
+      "text": "Responsible scaling policy Our voluntary framework for managing catastrophic risks from advanced AI systems.",
+      "href": "/responsible-scaling-policy",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 968,
+        "y": 2008,
+        "w": 428,
+        "h": 627
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(3) > article > a"
+    },
+    {
+      "tag": "button",
+      "text": "Related to Core views on AI safety: When, why, what, and how",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1412,
+        "y": 1974,
+        "w": 36,
+        "h": 18
+      },
+      "selector": "#base-ui-_R_1tcd95fiv9kcnnb_"
+    },
+    {
+      "tag": "a",
+      "text": "Policy",
+      "href": "/news/policy",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1464,
+        "y": 1974,
+        "w": 37,
+        "h": 16
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(4) > article > header > p > a"
+    },
+    {
+      "tag": "a",
+      "text": "Core views on AI safety Why we believe AI safety research is critical, and how we approach it at Anthropic.",
+      "href": "/news/core-views-on-ai-safety",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1412,
+        "y": 2008,
+        "w": 428,
+        "h": 627
+      },
+      "selector": "body > main > article > section:nth-of-type(4) > div > div > div:nth-of-type(1) > ul > li:nth-of-type(4) > article > a"
+    },
+    {
+      "tag": "a",
+      "text": "Anthropic home",
+      "href": "/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 80,
+        "y": 2818,
+        "w": 170,
+        "h": 14
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(1) > a"
+    },
+    {
+      "tag": "button",
+      "text": "Research",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 2810,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_1adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Policy",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 2862,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_2adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Commitments",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 2914,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_3adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Company",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 2966,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_4adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Products",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 3018,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_5adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Models",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 3070,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_6adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Solutions",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 3122,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_7adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Help and security",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 3174,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_8adkcnnbH2_"
+    },
+    {
+      "tag": "button",
+      "text": "Terms and policies",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 524,
+        "y": 3226,
+        "w": 872,
+        "h": 52
+      },
+      "selector": "#base-ui-_R_9adkcnnbH2_"
+    },
+    {
+      "tag": "a",
+      "text": "Claude.ai",
+      "href": "https://claude.ai/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1560,
+        "y": 2962,
+        "w": 73,
+        "h": 27
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(3) > section:nth-of-type(2) > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Claude console",
+      "href": "https://platform.claude.com/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1560,
+        "y": 2988,
+        "w": 111,
+        "h": 27
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(3) > section:nth-of-type(2) > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Link to Anthropic's youtube account",
+      "href": "https://www.youtube.com/@anthropic-ai",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 80,
+        "y": 3258,
+        "w": 24,
+        "h": 14
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(4) > div > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Link to Anthropic's x account",
+      "href": "https://x.com/AnthropicAI",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 116,
+        "y": 3258,
+        "w": 24,
+        "h": 14
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(4) > div > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Link to Anthropic's linkedin account",
+      "href": "https://www.linkedin.com/company/anthropicresearch",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 152,
+        "y": 3258,
+        "w": 24,
+        "h": 14
+      },
+      "selector": "body > footer > div:nth-of-type(2) > div:nth-of-type(4) > div > ul > li:nth-of-type(3) > a"
+    }
+  ],
+  "links": [
+    {
+      "text": "News",
+      "href": "/news",
+      "dest": "/news",
+      "selector": "a[href=\"/news\"]",
+      "where": "nav",
+      "box": {
+        "x": 80,
+        "y": 28,
+        "w": 69,
+        "h": 28
+      }
+    },
+    {
+      "text": "Search",
+      "href": "/search",
+      "dest": "/search",
+      "selector": "a[href=\"/search\"]",
+      "where": "nav",
+      "box": {
+        "x": 1776,
+        "y": 28,
+        "w": 28,
+        "h": 28
+      }
+    },
+    {
+      "text": "here",
+      "href": "https://www.anthropic.com/legal/cookies",
+      "dest": "/legal/cookies",
+      "selector": "a[href=\"https://www.anthropic.com/legal/cookies\"]",
+      "where": "page",
+      "box": {
+        "x": 1773,
+        "y": 922,
+        "w": 32,
+        "h": 19
+      }
+    },
+    {
+      "text": "Read more",
+      "href": "/claude-fable-and-mythos-5-2",
+      "dest": "/claude-fable-and-mythos-5-2",
+      "selector": "a[href=\"/claude-fable-and-mythos-5-2\"] >> visible=true >> nth=0",
+      "where": "page",
+      "box": {
+        "x": 818,
+        "y": 1000,
+        "w": 136,
+        "h": 36
+      }
+    },
+    {
+      "text": "Announcements",
+      "href": "/news/announcements",
+      "dest": "/news/announcements",
+      "selector": "a[href=\"/news/announcements\"] >> visible=true >> nth=0",
+      "where": "nav",
+      "box": {
+        "x": 164,
+        "y": 1414,
+        "w": 103,
+        "h": 16
+      }
+    },
+    {
+      "text": "Introducing Fable 5.2 and Mythos 5.2",
+      "href": "/claude-fable-and-mythos-5-2",
+      "dest": "/claude-fable-and-mythos-5-2",
+      "selector": "a[href=\"/claude-fable-and-mythos-5-2\"] >> visible=true >> nth=1",
+      "where": "page",
+      "box": {
+        "x": 112,
+        "y": 1447,
+        "w": 395,
+        "h": 28
+      }
+    },
+    {
+      "text": "Fable",
+      "href": "/claude/fable",
+      "dest": "/claude/fable",
+      "selector": "a[href=\"/claude/fable\"]",
+      "where": "page",
+      "box": {
+        "x": 474,
+        "y": 1643,
+        "w": 58,
+        "h": 23
+      }
+    },
+    {
+      "text": "Mythos",
+      "href": "/claude/mythos",
+      "dest": "/claude/mythos",
+      "selector": "a[href=\"/claude/mythos\"]",
+      "where": "page",
+      "box": {
+        "x": 548,
+        "y": 1643,
+        "w": 74,
+        "h": 23
+      }
+    },
+    {
+      "text": "View",
+      "href": "/claude-fable-5-2-mythos-5-2-system-card",
+      "dest": "/claude-fable-5-2-mythos-5-2-system-card",
+      "selector": "a[href=\"/claude-fable-5-2-mythos-5-2-system-card\"]",
+      "where": "page",
+      "box": {
+        "x": 566,
+        "y": 1694,
+        "w": 56,
+        "h": 23
+      }
+    },
+    {
+      "text": "Read announcement",
+      "href": "/claude-fable-and-mythos-5-2",
+      "dest": "/claude-fable-and-mythos-5-2",
+      "selector": "a[href=\"/claude-fable-and-mythos-5-2\"] >> visible=true >> nth=2",
+      "where": "page",
+      "box": {
+        "x": 112,
+        "y": 1738,
+        "w": 512,
+        "h": 36
+      }
+    },
+    {
+      "text": "Introducing Claude Opus 5.5",
+      "href": "/claude-opus-5-5",
+      "dest": "/claude-opus-5-5",
+      "selector": "a[href=\"/claude-opus-5-5\"] >> visible=true >> nth=0",
+      "where": "page",
+      "box": {
+        "x": 704,
+        "y": 1447,
+        "w": 305,
+        "h": 28
+      }
+    },
+    {
+      "text": "Opus",
+      "href": "/claude/opus",
+      "dest": "/claude/opus",
+      "selector": "a[href=\"/claude/opus\"]",
+      "where": "page",
+      "box": {
+        "x": 1156,
+        "y": 1643,
+        "w": 58,
+        "h": 23
+      }
+    },
+    {
+      "text": "View",
+      "href": "/document/claude-opus-5-5-system-card",
+      "dest": "/document/claude-opus-5-5-system-card",
+      "selector": "a[href=\"/document/claude-opus-5-5-system-card\"]",
+      "where": "page",
+      "box": {
+        "x": 1158,
+        "y": 1694,
+        "w": 56,
+        "h": 23
+      }
+    },
+    {
+      "text": "Read announcement",
+      "href": "/claude-opus-5-5",
+      "dest": "/claude-opus-5-5",
+      "selector": "a[href=\"/claude-opus-5-5\"] >> visible=true >> nth=1",
+      "where": "page",
+      "box": {
+        "x": 704,
+        "y": 1738,
+        "w": 512,
+        "h": 36
+      }
+    },
+    {
+      "text": "Introducing Claude Sonnet 5.5",
+      "href": "/claude-sonnet-5-5",
+      "dest": "/claude-sonnet-5-5",
+      "selector": "a[href=\"/claude-sonnet-5-5\"] >> visible=true >> nth=0",
+      "where": "page",
+      "box": {
+        "x": 1296,
+        "y": 1447,
+        "w": 325,
+        "h": 28
+      }
+    },
+    {
+      "text": "Sonnet",
+      "href": "/claude/sonnet",
+      "dest": "/claude/sonnet",
+      "selector": "a[href=\"/claude/sonnet\"]",
+      "where": "page",
+      "box": {
+        "x": 1736,
+        "y": 1643,
+        "w": 70,
+        "h": 23
+      }
+    },
+    {
+      "text": "View",
+      "href": "/document/claude-sonnet-5-5-system-card",
+      "dest": "/document/claude-sonnet-5-5-system-card",
+      "selector": "a[href=\"/document/claude-sonnet-5-5-system-card\"]",
+      "where": "page",
+      "box": {
+        "x": 1750,
+        "y": 1694,
+        "w": 56,
+        "h": 23
+      }
+    },
+    {
+      "text": "Read announcement",
+      "href": "/claude-sonnet-5-5",
+      "dest": "/claude-sonnet-5-5",
+      "selector": "a[href=\"/claude-sonnet-5-5\"] >> visible=true >> nth=1",
+      "where": "page",
+      "box": {
+        "x": 1296,
+        "y": 1738,
+        "w": 512,
+        "h": 36
+      }
+    },
+    {
+      "text": "Institute",
+      "href": "/search?topic=institute",
+      "dest": "/search?topic=institute",
+      "selector": "a[href=\"/search?topic=institute\"]",
+      "where": "nav",
+      "box": {
+        "x": 132,
+        "y": 1974,
+        "w": 53,
+        "h": 16
+      }
+    },
+    {
+      "text": "The Anthropic Institute Our effort to confront the most significant challenges t",
+      "href": "/institute",
+      "dest": "/institute",
+      "selector": "a[href=\"/institute\"]",
+      "where": "page",
+      "box": {
+        "x": 80,
+        "y": 2008,
+        "w": 428,
+        "h": 627
+      }
+    },
+    {
+      "text": "Alignment",
+      "href": "/research/team/alignment",
+      "dest": "/research/team/alignment",
+      "selector": "a[href=\"/research/team/alignment\"]",
+      "where": "nav",
+      "box": {
+        "x": 576,
+        "y": 1974,
+        "w": 64,
+        "h": 16
+      }
+    },
+    {
+      "text": "Claude's Constitution A detailed description of our vision for Claude’s values a",
+      "href": "/constitution",
+      "dest": "/constitution",
+      "selector": "a[href=\"/constitution\"]",
+      "where": "page",
+      "box": {
+        "x": 524,
+        "y": 2008,
+        "w": 428,
+        "h": 607
+      }
+    },
+    {
+      "text": "Responsible Scaling Policy",
+      "href": "/search?topic=responsible-scaling-policy",
+      "dest": "/search?topic=responsible-scaling-policy",
+      "selector": "a[href=\"/search?topic=responsible-scaling-policy\"]",
+      "where": "nav",
+      "box": {
+        "x": 1020,
+        "y": 1974,
+        "w": 164,
+        "h": 16
+      }
+    },
+    {
+      "text": "Responsible scaling policy Our voluntary framework for managing catastrophic ris",
+      "href": "/responsible-scaling-policy",
+      "dest": "/responsible-scaling-policy",
+      "selector": "a[href=\"/responsible-scaling-policy\"]",
+      "where": "page",
+      "box": {
+        "x": 968,
+        "y": 2008,
+        "w": 428,
+        "h": 627
+      }
+    },
+    {
+      "text": "Policy",
+      "href": "/news/policy",
+      "dest": "/news/policy",
+      "selector": "a[href=\"/news/policy\"]",
+      "where": "nav",
+      "box": {
+        "x": 1464,
+        "y": 1974,
+        "w": 37,
+        "h": 16
+      }
+    },
+    {
+      "text": "Core views on AI safety Why we believe AI safety research is critical, and how w",
+      "href": "/news/core-views-on-ai-safety",
+      "dest": "/news/core-views-on-ai-safety",
+      "selector": "a[href=\"/news/core-views-on-ai-safety\"]",
+      "where": "page",
+      "box": {
+        "x": 1412,
+        "y": 2008,
+        "w": 428,
+        "h": 627
+      }
+    }
+  ],
+  "pageHeight": 3358,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "content": {
+    "x": 80,
+    "w": 1760
+  },
+  "views": [
+    {
+      "scrollY": 0,
+      "file": "scout/view-00.png"
+    },
+    {
+      "scrollY": 1080,
+      "file": "scout/view-01.png"
+    },
+    {
+      "scrollY": 2160,
+      "file": "scout/view-02.png"
+    },
+    {
+      "scrollY": 3240,
+      "file": "scout/view-03.png"
+    }
+  ],
+  "logo": {
+    "file": "scout/logo.png",
+    "text": "Anthropic",
+    "w": 170,
+    "h": 24
+  },
+  "fontMatch": {
+    "heading": {
+      "site": "anthropicSerif",
+      "google": "Source Serif 4",
+      "exact": false,
+      "score": 0.43,
+      "category": "serif",
+      "weight": 400,
+      "runnersUp": [
+        "Bitter",
+        "Literata",
+        "Young Serif"
+      ]
+    },
+    "body": {
+      "site": "anthropicSans",
+      "google": "Instrument Sans",
+      "exact": false,
+      "score": 0.457,
+      "category": "sans",
+      "weight": 400,
+      "runnersUp": [
+        "Outfit",
+        "Plus Jakarta Sans",
+        "Raleway"
+      ]
+    }
+  }
+}

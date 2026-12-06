@@ -1,0 +1,280 @@
+{
+  "url": "https://memularity.com",
+  "product": "Memularity",
+  "cta": "memularity.com",
+  "audience": "People who use more than one AI assistant",
+  "remember": "Your AI tools share one memory",
+  "platform": "X and LinkedIn",
+  "style": "dark-mono",
+  "fps": 30,
+  "brand": {
+    "bg": "#0C0C0C",
+    "ink": "#FFFFFF",
+    "muted": "#7E7E7E",
+    "accent": "#0071E3",
+    "font": "Fira Code"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "type": "screen",
+      "duration": 3.6,
+      "screen": "Home hero",
+      "action": "Slow push onto the headline, cursor drifts to Connect MCP",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "cursor": {
+          "x": 1560,
+          "y": 860
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.45,
+          "ms": 2600
+        },
+        {
+          "at": 0.6,
+          "do": "move",
+          "target": "text=Connect MCP",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "screen",
+      "duration": 2.8,
+      "screen": "The problem line",
+      "action": "Zoom hard on 'A new chat shouldn't mean explaining everything again.'",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=A new chat shouldn",
+        "offset": 0.42,
+        "cursor": {
+          "x": 1250,
+          "y": 700
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": "text=A new chat shouldn",
+          "scale": 2.1,
+          "ms": 700
+        },
+        {
+          "at": 0.3,
+          "do": "move",
+          "target": "text=A new chat shouldn",
+          "dx": 240,
+          "dy": 26,
+          "ms": 1100
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "screen",
+      "duration": 4.0,
+      "screen": "Claude, OpenAI, Gemini, Grok -> one memory",
+      "action": "Scroll down to the diagram and push into it",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=Your AI tools, with shared context",
+        "offset": 0.25,
+        "cursor": {
+          "x": 1300,
+          "y": 640
+        }
+      },
+      "actions": [
+        {
+          "at": 0.1,
+          "do": "scroll",
+          "to": "text=Intelligence is free",
+          "offset": 0.8,
+          "ms": 1300
+        },
+        {
+          "at": 1.45,
+          "do": "zoom",
+          "target": {
+            "x": 430,
+            "y": 1020,
+            "w": 680,
+            "h": 290
+          },
+          "scale": 1.75,
+          "ms": 900
+        },
+        {
+          "at": 1.5,
+          "do": "move",
+          "target": "text=Intelligence is free",
+          "dx": 160,
+          "dy": -150,
+          "ms": 1200
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "screen",
+      "duration": 2.8,
+      "screen": "Privacy promise",
+      "action": "Zoom onto 'Your memory is exclusively yours'",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=Your memory is exclusively yours",
+        "offset": 0.45,
+        "cursor": {
+          "x": 900,
+          "y": 760
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": "text=Your memory is exclusively yours",
+          "scale": 1.9,
+          "ms": 800
+        },
+        {
+          "at": 0.4,
+          "do": "move",
+          "target": "text=Your memory is exclusively yours",
+          "dx": -120,
+          "dy": 40,
+          "ms": 1200
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "screen",
+      "duration": 4.2,
+      "screen": "FAQ",
+      "action": "Click 'Which AI tools does it work with?' and the answer opens",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=FAQ",
+        "offset": 0.12,
+        "cursor": {
+          "x": 1500,
+          "y": 820
+        }
+      },
+      "actions": [
+        {
+          "at": 0.3,
+          "do": "click",
+          "target": "summary:has-text('Which AI tools')",
+          "dx": -200,
+          "ms": 900,
+          "zoom": 1.5
+        },
+        {
+          "at": 2.0,
+          "do": "move",
+          "target": "summary:has-text('Which AI tools')",
+          "dx": -60,
+          "dy": 70,
+          "ms": 900
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "screen",
+      "duration": 3.4,
+      "screen": "Nav -> Pricing",
+      "action": "Click Pricing in the nav",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "cursor": {
+          "x": 1150,
+          "y": 760
+        }
+      },
+      "actions": [
+        {
+          "at": 0.2,
+          "do": "click",
+          "target": "a:has-text('Pricing') >> nth=0",
+          "ms": 1000,
+          "zoom": 1.5
+        },
+        {
+          "at": 1.9,
+          "do": "unzoom",
+          "ms": 500
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "screen",
+      "duration": 4.0,
+      "screen": "Pricing page",
+      "action": "Push onto the $0 Starter plan, cursor rests on Get Started",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/pricing/",
+        "cursor": {
+          "x": 1250,
+          "y": 900
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": {
+            "x": 418,
+            "y": 506,
+            "w": 628,
+            "h": 271
+          },
+          "scale": 1.6,
+          "ms": 1100
+        },
+        {
+          "at": 0.5,
+          "do": "move",
+          "target": "text=$0",
+          "dx": 30,
+          "dy": 60,
+          "ms": 1300
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "endcard",
+      "duration": 5.2,
+      "screen": "End card",
+      "action": "Product name, then the URL",
+      "text": "Memularity / memularity.com",
+      "sound": ""
+    }
+  ]
+}

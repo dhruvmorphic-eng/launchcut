@@ -1,0 +1,333 @@
+{
+  "url": "https://www.anthropic.com",
+  "product": "Claude's Constitution",
+  "cta": "anthropic.com/constitution",
+  "audience": "People curious how Claude is meant to think and behave",
+  "remember": "Claude's constitution sets out its values, in priority order, and anyone can read it",
+  "platform": "YouTube and LinkedIn",
+  "mode": "explainer",
+  "style": "calm",
+  "fps": 60,
+  "grade": "cinematic",
+  "frame": {
+    "x": 560,
+    "w": 800
+  },
+  "brand": {
+    "bg": "#FAF9F5",
+    "ink": "#141413",
+    "muted": "#6B6A65",
+    "accent": "#C96442",
+    "font": "Instrument Sans",
+    "headingFont": "Source Serif 4"
+  },
+  "shots": [
+    {
+      "id": "c01",
+      "type": "card",
+      "duration": 3.2,
+      "kicker": "Explainer",
+      "text": "What is Claude's Constitution?",
+      "screen": "Title card",
+      "action": "The question this video answers (framing, not a claim)",
+      "vo": "What is Claude's Constitution?"
+    },
+    {
+      "id": "s01",
+      "type": "screen",
+      "duration": 4.6,
+      "screen": "Constitution page top",
+      "action": "Push onto the title",
+      "text": "Our vision for Claude's character",
+      "setup": {
+        "path": "/constitution",
+        "cursor": {
+          "x": 1480,
+          "y": 900
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.8,
+          "ms": 2600
+        }
+      ],
+      "drift": true,
+      "vo": "It's Anthropic's vision for Claude's character."
+    },
+    {
+      "id": "s02",
+      "type": "screen",
+      "duration": 8.8,
+      "screen": "What it is",
+      "action": "Read the first paragraph",
+      "text": "It plays a crucial role in our training process",
+      "setup": {
+        "path": "/constitution",
+        "scrollTo": "text=Claude’s constitution is a detailed description",
+        "offset": 0.4,
+        "cursor": {
+          "x": 1500,
+          "y": 900
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=Claude’s constitution is a detailed description",
+          "scale": 2,
+          "ms": 1400
+        },
+        {
+          "at": 0.55,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Claude’s constitution is a detailed description",
+          "phrase": "detailed description",
+          "ms": 700
+        },
+        {
+          "at": 0.6,
+          "do": "move",
+          "target": "text=Claude’s constitution is a detailed description",
+          "dx": -240,
+          "dy": 10,
+          "ms": 900
+        },
+        {
+          "at": 1.7,
+          "do": "move",
+          "target": "text=Claude’s constitution is a detailed description",
+          "dx": 260,
+          "dy": 10,
+          "ms": 3600
+        },
+        {
+          "at": 4.3,
+          "do": "mark",
+          "style": "highlight",
+          "target": "text=Claude’s constitution is a detailed description",
+          "phrase": "crucial role",
+          "ms": 700
+        }
+      ],
+      "zoomScale": 1.21,
+      "vo": "A detailed description of Claude's values and behavior. It plays a crucial role in training, and directly shapes how Claude behaves."
+    },
+    {
+      "id": "c02",
+      "type": "card",
+      "duration": 5.9,
+      "kicker": "Claude's core values",
+      "text": "We believe Claude can demonstrate what a safe, helpful AI can look like",
+      "screen": "Section card",
+      "action": "The site's own line introduces the values",
+      "vo": "Anthropic believes Claude can demonstrate what a safe, helpful AI can look like."
+    },
+    {
+      "id": "s03",
+      "type": "screen",
+      "duration": 11.5,
+      "screen": "The four values",
+      "action": "Cursor walks down the four values in order",
+      "text": "Prioritizing being broadly safe first, broadly ethical second",
+      "setup": {
+        "path": "/constitution",
+        "scrollTo": "text=Claude’s core values",
+        "offset": 0.18,
+        "cursor": {
+          "x": 1500,
+          "y": 960
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=Claude’s core values",
+          "scale": 1.8,
+          "ms": 900
+        },
+        {
+          "at": 1.0,
+          "do": "move",
+          "target": "text=Broadly safe: Not undermining",
+          "dx": -330,
+          "ms": 900
+        },
+        {
+          "at": 1.3,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Broadly safe: Not undermining",
+          "phrase": "Broadly safe",
+          "ms": 500
+        },
+        {
+          "at": 2.2,
+          "do": "move",
+          "target": "text=Broadly ethical: Having good personal values",
+          "dx": -330,
+          "ms": 700
+        },
+        {
+          "at": 2.42,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Broadly ethical: Having good personal values",
+          "phrase": "Broadly ethical",
+          "ms": 500
+        },
+        {
+          "at": 3.5,
+          "do": "move",
+          "target": "text=Compliant with Anthropic’s guidelines: Acting",
+          "dx": -330,
+          "ms": 700
+        },
+        {
+          "at": 3.7,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Compliant with Anthropic’s guidelines: Acting",
+          "phrase": "Compliant with Anthropic’s guidelines",
+          "ms": 500
+        },
+        {
+          "at": 5.8,
+          "do": "move",
+          "target": "text=Genuinely helpful: Benefiting the operators",
+          "dx": -330,
+          "ms": 700
+        },
+        {
+          "at": 5.98,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Genuinely helpful: Benefiting the operators",
+          "phrase": "Genuinely helpful",
+          "ms": 500
+        }
+      ],
+      "zoomScale": 1.12,
+      "captionAt": "top",
+      "vo": "So Claude should be broadly safe, broadly ethical, compliant with Anthropic's guidelines, and genuinely helpful. When these conflict, it should generally put them in that order."
+    },
+    {
+      "id": "i01",
+      "type": "image",
+      "duration": 4.7,
+      "file": "images/earth-night.jpg",
+      "move": "in",
+      "credit": "Photo: European Space Agency (CC0)",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=127848764",
+      "licence": "CC0 1.0",
+      "redistribute": true,
+      "text": "Powerful AI models will be a new kind of force in the world",
+      "screen": "Cinematic still",
+      "action": "Slow push on Earth at night; the site's own line",
+      "vo": "Powerful AI models will be a new kind of force in the world."
+    },
+    {
+      "id": "s04",
+      "type": "screen",
+      "duration": 7.2,
+      "screen": "Being helpful",
+      "action": "Push onto the brilliant-friend paragraph",
+      "text": "A brilliant friend who happens to have the knowledge of a doctor",
+      "setup": {
+        "path": "/constitution",
+        "scrollTo": "text=Think about what it means to have access to a brilliant friend",
+        "offset": 0.4,
+        "cursor": {
+          "x": 1500,
+          "y": 960
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=Think about what it means to have access to a brilliant friend",
+          "scale": 1.9,
+          "ms": 2200
+        },
+        {
+          "at": 0.5,
+          "do": "move",
+          "target": "text=Think about what it means to have access to a brilliant friend",
+          "dx": -200,
+          "dy": -30,
+          "ms": 2600
+        },
+        {
+          "at": 1.15,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Think about what it means to have access to a brilliant friend",
+          "phrase": "brilliant friend",
+          "ms": 600
+        }
+      ],
+      "zoomScale": 1.27,
+      "vo": "Helpful the way a brilliant friend is, one with the knowledge of a doctor, lawyer, or financial advisor."
+    },
+    {
+      "id": "s05",
+      "type": "screen",
+      "duration": 5.9,
+      "screen": "Released under CC0",
+      "action": "Push onto the CC0 line",
+      "text": "It can be freely used by anyone for any purpose",
+      "setup": {
+        "path": "/constitution",
+        "scrollTo": "text=We’re releasing Claude’s constitution in full",
+        "offset": 0.45,
+        "cursor": {
+          "x": 1500,
+          "y": 960
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=We’re releasing Claude’s constitution in full",
+          "scale": 2,
+          "ms": 2400
+        },
+        {
+          "at": 1.3,
+          "do": "mark",
+          "style": "circle",
+          "target": "text=We’re releasing Claude’s constitution in full",
+          "phrase": "CC0",
+          "ms": 600
+        }
+      ],
+      "zoomScale": 1.26,
+      "vo": "And it's released under CC0, so anyone can use it, for any purpose."
+    },
+    {
+      "id": "e01",
+      "type": "endcard",
+      "duration": 4.6,
+      "screen": "End card",
+      "action": "Logo, then where to read it",
+      "text": "Anthropic / anthropic.com/constitution"
+    }
+  ],
+  "maxLength": 60,
+  "markColor": "#C96442",
+  "voice": {
+    "name": "Marcus K - Calm Documentary Narrator",
+    "id": "3H55HGnNE1XjYxigHSAS",
+    "model": "eleven_v4",
+    "source": "ElevenLabs text-to-speech",
+    "licence": "ElevenLabs paid plan output (commercial use per ElevenLabs terms)"
+  }
+}

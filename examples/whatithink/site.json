@@ -1,0 +1,442 @@
+{
+  "url": "https://whatithink.blog/",
+  "origin": "https://whatithink.blog",
+  "title": "what i think — quick takes on AI, tech & the news, by Dhruv Pradeep",
+  "description": "Quick, sourced takes on AI, tech and whatever the world is talking about. Written by Dhruv Pradeep.",
+  "siteName": "what i think",
+  "bodyBackground": "rgb(255, 255, 255)",
+  "bodyColor": "rgb(0, 0, 0)",
+  "fonts": {
+    "heading": "VT323, ui-monospace, monospace",
+    "body": "\"Fira Code\", ui-monospace, Menlo, monospace"
+  },
+  "colors": [
+    {
+      "color": "rgb(0, 0, 0)",
+      "weight": 62279
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "weight": 9196
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "what i think_",
+      "box": {
+        "x": 636,
+        "y": 32,
+        "w": 648,
+        "h": 56
+      },
+      "selector": "body > header > h1"
+    },
+    {
+      "tag": "h2",
+      "text": "latest thoughts",
+      "box": {
+        "x": 636,
+        "y": 203,
+        "w": 648,
+        "h": 24
+      },
+      "selector": "body > main > h2"
+    }
+  ],
+  "interactive": [
+    {
+      "tag": "a",
+      "text": "dhruvpradeep.in",
+      "href": "https://dhruvpradeep.in/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 862,
+        "y": 128,
+        "w": 26,
+        "h": 26
+      },
+      "selector": "body > header > p:nth-of-type(2) > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "LinkedIn",
+      "href": "https://www.linkedin.com/in/dhruvprad/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 898,
+        "y": 128,
+        "w": 26,
+        "h": 26
+      },
+      "selector": "body > header > p:nth-of-type(2) > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "X (Twitter)",
+      "href": "https://x.com/dhruvprad",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 934,
+        "y": 128,
+        "w": 26,
+        "h": 26
+      },
+      "selector": "body > header > p:nth-of-type(2) > a:nth-of-type(3)"
+    },
+    {
+      "tag": "a",
+      "text": "I Built a Claude Code Plugin Without Touching My Keyboard",
+      "href": "/posts/pixel-buddy-built-without-a-keyboard/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 753,
+        "y": 245,
+        "w": 513,
+        "h": 20
+      },
+      "selector": "body > main > ul > li:nth-of-type(1) > span > a"
+    },
+    {
+      "tag": "a",
+      "text": "1 source",
+      "href": "/posts/pixel-buddy-built-without-a-keyboard/#sources",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 327,
+        "w": 88,
+        "h": 22
+      },
+      "selector": "body > main > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#claude",
+      "href": "/tags/claude/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 357,
+        "w": 55,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(1) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#vibe-coding",
+      "href": "/tags/vibe-coding/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 703,
+        "y": 357,
+        "w": 94,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(1) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#open-source",
+      "href": "/tags/open-source/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 808,
+        "y": 357,
+        "w": 94,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(1) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "tag": "a",
+      "text": "“Whoever Wins AI, Wins” — So Why Does Everyone Feel Like They’re Losing?",
+      "href": "/posts/whoever-wins-ai-wins/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 403,
+        "w": 621,
+        "h": 44
+      },
+      "selector": "body > main > ul > li:nth-of-type(2) > span > a"
+    },
+    {
+      "tag": "a",
+      "text": "+9 18 sources",
+      "href": "/posts/whoever-wins-ai-wins/#sources",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 533,
+        "w": 238,
+        "h": 22
+      },
+      "selector": "body > main > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#ai",
+      "href": "/tags/ai/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 563,
+        "w": 23,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#anthropic",
+      "href": "/tags/anthropic/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 671,
+        "y": 563,
+        "w": 78,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#recession",
+      "href": "/tags/recession/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 761,
+        "y": 563,
+        "w": 78,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(2) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#china",
+      "href": "/tags/china/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 851,
+        "y": 563,
+        "w": 47,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(2) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Delimitation Passed. Federalism Took the Hit.",
+      "href": "/posts/delimitation-federalism/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 753,
+        "y": 609,
+        "w": 405,
+        "h": 20
+      },
+      "selector": "body > main > ul > li:nth-of-type(3) > span > a"
+    },
+    {
+      "tag": "a",
+      "text": "4 sources",
+      "href": "/posts/delimitation-federalism/#sources",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 691,
+        "w": 146,
+        "h": 22
+      },
+      "selector": "body > main > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#india",
+      "href": "/tags/india/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 721,
+        "w": 47,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(3) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#politics",
+      "href": "/tags/politics/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 695,
+        "y": 721,
+        "w": 70,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(3) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#delimitation",
+      "href": "/tags/delimitation/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 777,
+        "y": 721,
+        "w": 101,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(3) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#federalism",
+      "href": "/tags/federalism/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 890,
+        "y": 721,
+        "w": 86,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(3) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Cursor Is Grok Build Now. Here's How Elon Got There in 8 Months.",
+      "href": "/posts/cursor-is-grok-build/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 766,
+        "w": 621,
+        "h": 44
+      },
+      "selector": "body > main > ul > li:nth-of-type(4) > span > a"
+    },
+    {
+      "tag": "a",
+      "text": "5 sources",
+      "href": "/posts/cursor-is-grok-build/#sources",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 872,
+        "w": 163,
+        "h": 22
+      },
+      "selector": "body > main > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#ai",
+      "href": "/tags/ai/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 636,
+        "y": 902,
+        "w": 23,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(4) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#elon",
+      "href": "/tags/elon/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 671,
+        "y": 902,
+        "w": 39,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(4) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#spacex",
+      "href": "/tags/spacex/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 722,
+        "y": 902,
+        "w": 55,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(4) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "tag": "a",
+      "text": "#cursor",
+      "href": "/tags/cursor/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 789,
+        "y": 902,
+        "w": 55,
+        "h": 17
+      },
+      "selector": "body > main > ul > li:nth-of-type(4) > ul > li:nth-of-type(4) > a"
+    },
+    {
+      "tag": "a",
+      "text": "rss",
+      "href": "/rss.xml",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1261,
+        "y": 971,
+        "w": 23,
+        "h": 21
+      },
+      "selector": "body > footer > span > a"
+    }
+  ],
+  "pageHeight": 1080,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "content": {
+    "x": 636,
+    "w": 648
+  },
+  "views": [
+    {
+      "scrollY": 0,
+      "file": "scout/view-00.png"
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "url": "https://www.anthropic.com",
+  "product": "Claude Opus 5.5",
+  "cta": "anthropic.com/claude-opus-5-5",
+  "audience": "Developers and teams choosing a frontier model",
+  "remember": "Opus 5.5 performs like Fable 5.1 on most work and costs 40% less than Opus 5",
+  "platform": "YouTube, X and LinkedIn",
+  "style": "calm",
+  "mode": "launch",
+  "maxLength": 65,
+  "fps": 60,
+  "grade": "cinematic",
+  "frame": {
+    "x": 560,
+    "w": 800
+  },
+  "brand": {
+    "bg": "#FAF9F5",
+    "ink": "#141413",
+    "muted": "#6B6A65",
+    "accent": "#E86834",
+    "font": "Instrument Sans",
+    "headingFont": "Source Serif 4"
+  },
+  "markColor": "#E86834",
+  "voice": {
+    "name": "Verity X - Calm British Narration",
+    "id": "1hlpeD1ydbI2ow0Tt3EW",
+    "model": "eleven_v4",
+    "source": "ElevenLabs text-to-speech",
+    "licence": "ElevenLabs paid plan output (commercial use per ElevenLabs terms)"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "type": "screen",
+      "duration": 7.8,
+      "screen": "Opus 5.5 hero",
+      "action": "Slow push onto the title over the orange horizon",
+      "text": "",
+      "vo": "Introducing Claude Opus 5.5. The first model in the new Claude 5.5 family.",
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "cursor": {
+          "x": 1560,
+          "y": 900
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": {
+            "x": 560,
+            "y": 470,
+            "w": 960,
+            "h": 170
+          },
+          "scale": 1.45,
+          "ms": 7200
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "screen",
+      "duration": 8.7,
+      "screen": "The headline claim",
+      "action": "Underline the Fable 5.1 claim, highlight the 40%",
+      "text": "",
+      "vo": "It performs at the level of Claude Fable 5.1 on most work, and costs forty percent less to run than Opus 5.",
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "scrollTo": "text=We’re introducing Claude Opus 5.5, the first model",
+        "offset": 0.4,
+        "cursor": {
+          "x": 1560,
+          "y": 960
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=We’re introducing Claude Opus 5.5, the first model",
+          "scale": 1.7,
+          "ms": 900
+        },
+        {
+          "at": 0.55,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=We’re introducing Claude Opus 5.5, the first model",
+          "phrase": "performs at the level of Claude Fable 5.1 on most work",
+          "ms": 3000
+        },
+        {
+          "at": 4.85,
+          "do": "mark",
+          "style": "highlight",
+          "target": "text=We’re introducing Claude Opus 5.5, the first model",
+          "phrase": "costs 40% less to run than Opus 5",
+          "ms": 1800
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "screen",
+      "duration": 8,
+      "screen": "Pricing",
+      "action": "Box the old price, circle the new one",
+      "text": "",
+      "vo": "Input drops from five dollars to four per million tokens. Output, from twenty-five to twenty.",
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "scrollTo": "text=Prices per 1M tokens",
+        "offset": 0.42,
+        "cursor": {
+          "x": 1560,
+          "y": 960
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "xpath=//*[normalize-space()='Prices per 1M tokens']/ancestor::*[.//*[normalize-space()='Cache writes']][1]",
+          "scale": 2.2,
+          "ms": 900
+        },
+        {
+          "at": 1.5,
+          "do": "mark",
+          "style": "box",
+          "target": "text=\"$5\"",
+          "ms": 450,
+          "color": "#6B6A65",
+          "hold": 1.3
+        },
+        {
+          "at": 2.54,
+          "do": "mark",
+          "style": "circle",
+          "target": "text=\"$4\"",
+          "ms": 550
+        },
+        {
+          "at": 5.66,
+          "do": "mark",
+          "style": "box",
+          "target": "text=\"$25\"",
+          "ms": 450,
+          "color": "#6B6A65",
+          "hold": 1
+        },
+        {
+          "at": 6.86,
+          "do": "mark",
+          "style": "circle",
+          "target": "text=\"$20\"",
+          "ms": 550
+        }
+      ],
+      "zoomScale": 1.1
+    },
+    {
+      "id": "s04",
+      "type": "screen",
+      "duration": 5.6,
+      "screen": "Terminal-Bench 4.0 chart",
+      "action": "Circle Opus 5.5 in the chart legend",
+      "text": "",
+      "vo": "It leads in agentic coding, computer use, and knowledge work.",
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "scrollTo": "text=\"Terminal-Bench 4.0\"",
+        "offset": 0.2,
+        "cursor": {
+          "x": 1560,
+          "y": 980
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "xpath=//*[normalize-space()='Terminal-Bench 4.0']/ancestor::*[.//*[normalize-space()='GPT-5.6 Sol']][1]",
+          "scale": 1.5,
+          "ms": 1100
+        },
+        {
+          "at": 1,
+          "do": "mark",
+          "style": "circle",
+          "target": "li:has-text(\"Opus 5.5\") >> nth=0",
+          "ms": 600
+        },
+        {
+          "at": 2.6,
+          "do": "zoom",
+          "target": "xpath=(//li[contains(normalize-space(),'Opus 5.5')])[1]/parent::*",
+          "scale": 2.8,
+          "ms": 1500
+        }
+      ],
+      "zoomScale": 1.22
+    },
+    {
+      "id": "s05",
+      "type": "screen",
+      "duration": 10.2,
+      "screen": "Coding",
+      "action": "Push onto the 200,000-line audit; highlight Opus 5's 20 hours",
+      "text": "",
+      "vo": "One early tester audited and fixed a two-hundred-thousand-line codebase in under three hours. Opus 5 took over twenty.",
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "scrollTo": "text=Opus 5.5 is particularly good at long and sprawling jobs",
+        "offset": 0.4,
+        "cursor": {
+          "x": 1560,
+          "y": 980
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=Opus 5.5 is particularly good at long and sprawling jobs",
+          "phrase": "An early tester used it to audit and fix a 200,000-line codebase in under three hours, where Opus 5 took over 20 hours",
+          "scale": 2.3,
+          "ms": 1400
+        },
+        {
+          "at": 1.66,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Opus 5.5 is particularly good at long and sprawling jobs",
+          "phrase": "audit and fix a 200,000-line codebase in under three hours",
+          "ms": 4200
+        },
+        {
+          "at": 7.2,
+          "do": "mark",
+          "style": "highlight",
+          "target": "text=Opus 5.5 is particularly good at long and sprawling jobs",
+          "phrase": "where Opus 5 took over 20 hours",
+          "ms": 1300
+        }
+      ],
+      "zoomScale": 1.05
+    },
+    {
+      "id": "i01",
+      "type": "image",
+      "duration": 5.1,
+      "file": "images/horizon.jpg",
+      "move": "in",
+      "text": "Pacing the frontier",
+      "credit": "Photo: NASA Earth Observatory (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=20106899",
+      "licence": "CC BY 2.0",
+      "redistribute": true,
+      "vo": "It's Anthropic's first release since calling for pacing the frontier.",
+      "voAt": 0.25,
+      "screen": "Earth's limb from orbit",
+      "action": "Slow push; matches the page's horizon artwork"
+    },
+    {
+      "id": "s06",
+      "type": "screen",
+      "duration": 7.9,
+      "screen": "Alignment",
+      "action": "Underline the alignment result",
+      "text": "",
+      "vo": "And on safety, it scored better than any recent Claude model on nearly every measure of misaligned behavior.",
+      "voAt": 0.2,
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "scrollTo": "text=On our primary evaluation suite, an automated behavioral audit",
+        "offset": 0.4,
+        "cursor": {
+          "x": 1560,
+          "y": 980
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=On our primary evaluation suite, an automated behavioral audit",
+          "phrase": "Opus 5.5 scored better than any recent Claude model on nearly every measure of misaligned behavior",
+          "scale": 2.3,
+          "ms": 1300
+        },
+        {
+          "at": 1.72,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=On our primary evaluation suite, an automated behavioral audit",
+          "phrase": "scored better than any recent Claude model on nearly every measure of misaligned behavior",
+          "ms": 4600
+        }
+      ],
+      "zoomScale": 1.1
+    },
+    {
+      "id": "s07",
+      "type": "screen",
+      "duration": 5.9,
+      "screen": "Availability",
+      "action": "Underline 'now available on all platforms'",
+      "text": "",
+      "vo": "Claude Opus 5.5. Available now, on all platforms.",
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "scrollTo": "text=Claude Opus 5.5 is now available on all platforms",
+        "offset": 0.45,
+        "cursor": {
+          "x": 1560,
+          "y": 980
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=Claude Opus 5.5 is now available on all platforms",
+          "phrase": "Claude Opus 5.5 is now available on all platforms",
+          "scale": 2.1,
+          "ms": 1200
+        },
+        {
+          "at": 3,
+          "do": "mark",
+          "style": "underline",
+          "target": "text=Claude Opus 5.5 is now available on all platforms",
+          "phrase": "now available on all platforms",
+          "ms": 1300
+        }
+      ],
+      "zoomScale": 1.24
+    },
+    {
+      "id": "e01",
+      "type": "endcard",
+      "duration": 4.5,
+      "logo": false,
+      "screen": "End card",
+      "action": "Name, then the link",
+      "text": "Claude Opus 5.5 / anthropic.com/claude-opus-5-5"
+    }
+  ]
+}

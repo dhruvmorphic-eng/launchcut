@@ -1,0 +1,300 @@
+{
+  "url": "https://dhruvpradeep.in",
+  "product": "dhruv pradeep",
+  "cta": "dhruvpradeep.in",
+  "audience": "Founders, investors and people curious about Cnvrted",
+  "remember": "A 19-year-old founder building Cnvrted, writing in public",
+  "platform": "LinkedIn and X",
+  "style": "calm",
+  "fps": 30,
+  "brand": {
+    "bg": "#EFEEE9",
+    "ink": "#191917",
+    "muted": "#6E6E68",
+    "accent": "#2B3BD1",
+    "font": "Inter Tight"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "type": "screen",
+      "duration": 4.0,
+      "screen": "Home hero",
+      "action": "Push onto the name",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "h1",
+        "offset": 0.45,
+        "cursor": {
+          "x": 1500,
+          "y": 860
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.5,
+          "ms": 3200
+        },
+        {
+          "at": 1.0,
+          "do": "move",
+          "target": "h1",
+          "dx": 380,
+          "dy": 90,
+          "ms": 1600
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "screen",
+      "duration": 3.2,
+      "screen": "The small details",
+      "action": "Punch in on the chai cup and the photo next to the name",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "h1",
+        "offset": 0.45,
+        "cursor": {
+          "x": 1150,
+          "y": 820
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": {
+            "x": 1300,
+            "y": 630,
+            "w": 100,
+            "h": 80
+          },
+          "scale": 3.0,
+          "ms": 900
+        },
+        {
+          "at": 0.3,
+          "do": "hover",
+          "target": {
+            "x": 1368,
+            "y": 660
+          },
+          "ms": 1200
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "screen",
+      "duration": 3.6,
+      "screen": "Now / Before / Latest",
+      "action": "Zoom onto the status list, cursor runs down it",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=co-founder & CEO",
+        "offset": 0.45,
+        "cursor": {
+          "x": 900,
+          "y": 700
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": {
+            "x": 380,
+            "y": 795,
+            "w": 420,
+            "h": 120
+          },
+          "scale": 2.2,
+          "ms": 800
+        },
+        {
+          "at": 0.3,
+          "do": "move",
+          "target": "text=Cnvrted · co-founder",
+          "ms": 900
+        },
+        {
+          "at": 1.6,
+          "do": "move",
+          "target": "text=The Anatomy of Misdirected Desire",
+          "ms": 900
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "screen",
+      "duration": 3.4,
+      "screen": "Bio",
+      "action": "Zoom onto the bio lines",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=I’m a founder from Bengaluru",
+        "offset": 0.4,
+        "cursor": {
+          "x": 820,
+          "y": 640
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": {
+            "x": 1035,
+            "y": 785,
+            "w": 350,
+            "h": 135
+          },
+          "scale": 2.3,
+          "ms": 900
+        },
+        {
+          "at": 0.6,
+          "do": "move",
+          "target": "text=whatithink.blog >> nth=0",
+          "dy": 18,
+          "ms": 1400
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "screen",
+      "duration": 2.0,
+      "screen": "Home -> Writing",
+      "action": "Click Writing (10)",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "a[href='/blog'] >> nth=0",
+        "offset": 0.55,
+        "cursor": {
+          "x": 1500,
+          "y": 820
+        }
+      },
+      "actions": [
+        {
+          "at": 0.1,
+          "do": "click",
+          "target": "a[href='/blog'] >> nth=0",
+          "ms": 1000,
+          "zoom": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "screen",
+      "duration": 4.6,
+      "screen": "Writing page",
+      "action": "Push in and read down the list of essays",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/blog",
+        "cursor": {
+          "x": 1500,
+          "y": 850
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.7,
+          "ms": 900
+        },
+        {
+          "at": 1.3,
+          "do": "unzoom",
+          "ms": 900
+        },
+        {
+          "at": 1.3,
+          "do": "scroll",
+          "to": 420,
+          "ms": 2600
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "screen",
+      "duration": 4.0,
+      "screen": "Where to find him",
+      "action": "Cursor sweeps across the social links",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=Bengaluru, India",
+        "offset": 0.3,
+        "cursor": {
+          "x": 1500,
+          "y": 900
+        }
+      },
+      "actions": [
+        {
+          "at": 0.0,
+          "do": "zoom",
+          "target": {
+            "x": 520,
+            "y": 1340,
+            "w": 720,
+            "h": 130
+          },
+          "scale": 2.0,
+          "ms": 900
+        },
+        {
+          "at": 0.3,
+          "do": "move",
+          "target": "text=↘︎LinkedIn",
+          "ms": 900
+        },
+        {
+          "at": 1.4,
+          "do": "move",
+          "target": "text=↘︎Substack",
+          "ms": 1300
+        },
+        {
+          "at": 2.9,
+          "do": "move",
+          "target": "text=↘︎GitHub",
+          "ms": 900
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "endcard",
+      "duration": 5.2,
+      "screen": "End card",
+      "action": "Name, then the URL",
+      "text": "dhruv pradeep / dhruvpradeep.in",
+      "sound": ""
+    }
+  ]
+}

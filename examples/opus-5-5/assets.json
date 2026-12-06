@@ -1,0 +1,120 @@
+{
+  "generated": "2026-12-06T07:16:54.046Z",
+  "assets": [
+    {
+      "kind": "music",
+      "file": "music.wav",
+      "source": "launchcut scripts/music.mjs (cinematic, 72 BPM)",
+      "licence": "MIT",
+      "redistribute": true,
+      "bpm": 72
+    },
+    {
+      "kind": "image",
+      "file": "images/horizon.jpg",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=20106899",
+      "licence": "CC BY 2.0",
+      "credit": "Photo: NASA Earth Observatory (CC BY 2.0)",
+      "redistribute": true
+    },
+    {
+      "kind": "sfx",
+      "files": [
+        "sfx/mark.wav",
+        "sfx/whoosh.wav",
+        "sfx/riser.wav",
+        "sfx/hit.wav"
+      ],
+      "source": "synthesised by launchcut scripts/sfx.mjs",
+      "licence": "MIT",
+      "redistribute": true
+    },
+    {
+      "kind": "voiceover",
+      "files": [
+        "vo/s01.mp3",
+        "vo/s02.mp3",
+        "vo/s03.mp3",
+        "vo/s04.mp3",
+        "vo/s05.mp3",
+        "vo/i01.mp3",
+        "vo/s06.mp3",
+        "vo/s07.mp3"
+      ],
+      "source": "ElevenLabs text-to-speech",
+      "voice": "Verity X - Calm British Narration",
+      "licence": "ElevenLabs paid plan output (commercial use per ElevenLabs terms)",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s01.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s02.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s03.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s04.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s05.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s06.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s07.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "logo",
+      "file": "scout/logo.png",
+      "source": "https://www.anthropic.com",
+      "licence": "the product's own logo, captured from its site",
+      "redistribute": false
+    },
+    {
+      "kind": "font",
+      "name": "Instrument Sans",
+      "source": "Google Fonts",
+      "licence": "SIL Open Font License (check the family's page)",
+      "redistribute": true
+    },
+    {
+      "kind": "font",
+      "name": "Source Serif 4",
+      "source": "Google Fonts",
+      "licence": "SIL Open Font License (check the family's page)",
+      "redistribute": true
+    }
+  ]
+}

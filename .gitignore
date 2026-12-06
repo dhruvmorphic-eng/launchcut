@@ -1,0 +1,22 @@
+node_modules/
+**/takes/
+**/out/raw.mp4
+**/edit/assets/
+**/edit/node_modules/
+.DS_Store
+.hf-cache
+examples/*/music.wav
+**/.hf-cache/
+# Third-party sites: recordings, screenshots and renders are not ours to redistribute (see assets.json).
+examples/anthropic/out/
+examples/anthropic/scout/
+**/edit/.hyperframes/
+examples/anthropic-explainer/out/
+examples/anthropic-explainer/scout/
+examples/opus-5-5/out/
+examples/opus-5-5/scout/
+# Voiceover audio: made on the user's own ElevenLabs account; not redistributed.
+**/vo/
+**/out-*.log
+**/vo-*/
+**/shotlist.before-*.json

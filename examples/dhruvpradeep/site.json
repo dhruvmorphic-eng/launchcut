@@ -1,0 +1,459 @@
+{
+  "url": "https://dhruvpradeep.in/",
+  "origin": "https://dhruvpradeep.in",
+  "title": "Dhruv Pradeep — Founder In Progress | Building Cnvrted",
+  "description": "Dhruv Pradeep is a 19-year-old founder from Bangalore building Cnvrted and previously ran marketing ops at Morphic.",
+  "siteName": "",
+  "bodyBackground": "rgb(239, 238, 233)",
+  "bodyColor": "rgb(25, 25, 23)",
+  "fonts": {
+    "heading": "\"Inter Tight\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "body": "\"IBM Plex Mono\", ui-monospace, monospace"
+  },
+  "colors": [
+    {
+      "color": "rgb(217, 215, 207)",
+      "weight": 357380
+    },
+    {
+      "color": "rgba(239, 238, 233, 0.86)",
+      "weight": 103500
+    },
+    {
+      "color": "rgb(25, 25, 23)",
+      "weight": 49226
+    },
+    {
+      "color": "rgba(25, 25, 23, 0.58)",
+      "weight": 6829
+    },
+    {
+      "color": "rgb(43, 59, 209)",
+      "weight": 5564
+    },
+    {
+      "color": "rgba(25, 25, 23, 0.7)",
+      "weight": 3811
+    },
+    {
+      "color": "rgba(25, 25, 23, 0.79)",
+      "weight": 145
+    },
+    {
+      "color": "rgb(43, 172, 118)",
+      "weight": 121
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "dhruv pradeep",
+      "box": {
+        "x": 375,
+        "y": 512,
+        "w": 1007,
+        "h": 148
+      },
+      "selector": "body > main > section:nth-of-type(1) > h1"
+    }
+  ],
+  "interactive": [
+    {
+      "tag": "a",
+      "text": "dhruv/",
+      "href": "/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 42,
+        "y": 18,
+        "w": 893,
+        "h": 19
+      },
+      "selector": "body > header > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "CONTACT",
+      "href": "/contact",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 935,
+        "y": 19,
+        "w": 50,
+        "h": 16
+      },
+      "selector": "body > header > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "NASA",
+      "href": "https://science.nasa.gov/specials/your-name-in-landsat/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1514,
+        "y": 420,
+        "w": 24,
+        "h": 11
+      },
+      "selector": "body > main > p:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "ചായ? spots I’d send you to ↗︎",
+      "href": "/cafes",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1286,
+        "y": 674,
+        "w": 96,
+        "h": 42
+      },
+      "selector": "body > main > section:nth-of-type(1) > div > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "last played: Inner Light by Elderbrook, Bob Moses, on Spotify",
+      "href": "https://open.spotify.com/track/40tPP3K10yMZxwnT65REKj",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1313,
+        "y": 646,
+        "w": 28,
+        "h": 28
+      },
+      "selector": "#np"
+    },
+    {
+      "tag": "a",
+      "text": "Cnvrted · co-founder & CEO↗︎",
+      "href": "/cnvrted",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 490,
+        "y": 804,
+        "w": 204,
+        "h": 14
+      },
+      "selector": "body > main > section:nth-of-type(2) > dl > div:nth-of-type(1) > dd > a"
+    },
+    {
+      "tag": "a",
+      "text": "Morphic · marketing ops↗︎",
+      "href": "https://morphic.com",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 490,
+        "y": 834,
+        "w": 184,
+        "h": 14
+      },
+      "selector": "body > main > section:nth-of-type(2) > dl > div:nth-of-type(2) > dd > a"
+    },
+    {
+      "tag": "a",
+      "text": "The Anatomy of Misdirected Desire · essay↗︎",
+      "href": "/blog/misdirected-desire",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 490,
+        "y": 865,
+        "w": 287,
+        "h": 14
+      },
+      "selector": "#latest"
+    },
+    {
+      "tag": "a",
+      "text": "whatithink.blog",
+      "href": "https://whatithink.blog/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1281,
+        "y": 897,
+        "w": 97,
+        "h": 19
+      },
+      "selector": "body > main > section:nth-of-type(2) > p > span:nth-of-type(6) > a"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎ About Me",
+      "href": "/about",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 558,
+        "y": 1013,
+        "w": 82,
+        "h": 47
+      },
+      "selector": "body > main > nav > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎ Cnvrted (co.)",
+      "href": "/cnvrted",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 707,
+        "y": 1013,
+        "w": 101,
+        "h": 47
+      },
+      "selector": "body > main > nav > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎ What I’m Learning",
+      "href": "/learning",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 875,
+        "y": 1013,
+        "w": 108,
+        "h": 47
+      },
+      "selector": "body > main > nav > a:nth-of-type(3)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎ Writing (10)",
+      "href": "/blog",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1050,
+        "y": 1013,
+        "w": 90,
+        "h": 47
+      },
+      "selector": "body > main > nav > a:nth-of-type(4)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎ Right Now",
+      "href": "/now",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 558,
+        "y": 1099,
+        "w": 82,
+        "h": 47
+      },
+      "selector": "body > main > nav > a:nth-of-type(5)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎ Play- books",
+      "href": "/playbooks",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 707,
+        "y": 1099,
+        "w": 101,
+        "h": 47
+      },
+      "selector": "body > main > nav > a:nth-of-type(6)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎LinkedIn",
+      "href": "https://www.linkedin.com/in/dhruvprad/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 590,
+        "y": 1412,
+        "w": 91,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎X",
+      "href": "https://x.com/dhruvprad",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 700,
+        "y": 1412,
+        "w": 32,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎Instagram",
+      "href": "https://www.instagram.com/dhruvprad/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 752,
+        "y": 1412,
+        "w": 106,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(3)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎Crunchbase",
+      "href": "https://www.crunchbase.com/person/dhruv-pradeep",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 877,
+        "y": 1412,
+        "w": 125,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(4)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎Bluesky",
+      "href": "https://bsky.app/profile/dhruvprad.bsky.social",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1021,
+        "y": 1412,
+        "w": 87,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(5)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎Substack",
+      "href": "https://dhruvprad.substack.com/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1127,
+        "y": 1412,
+        "w": 100,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(6)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎Product Hunt",
+      "href": "https://www.producthunt.com/@dhruvprad",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 590,
+        "y": 1442,
+        "w": 134,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(7)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎Medium",
+      "href": "https://medium.com/@dhruvpradeep",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 743,
+        "y": 1442,
+        "w": 90,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(8)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎whatithink.blog",
+      "href": "https://whatithink.blog/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 852,
+        "y": 1442,
+        "w": 150,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(9)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎GitHub",
+      "href": "https://github.com/dhruvmorphic-eng",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1021,
+        "y": 1442,
+        "w": 81,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(10)"
+    },
+    {
+      "tag": "a",
+      "text": "↘︎Reddit",
+      "href": "https://www.reddit.com/user/dhruvprad/",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 1122,
+        "y": 1442,
+        "w": 75,
+        "h": 27
+      },
+      "selector": "body > footer > div > dl > dd:nth-of-type(3) > a:nth-of-type(11)"
+    },
+    {
+      "tag": "a",
+      "text": "Dhruv is active. Contact",
+      "href": "/contact",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 28,
+        "y": 1012,
+        "w": 40,
+        "h": 40
+      },
+      "selector": "body > a"
+    }
+  ],
+  "pageHeight": 1569,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "content": {
+    "x": 382,
+    "w": 1157
+  },
+  "views": [
+    {
+      "scrollY": 0,
+      "file": "scout/view-00.png"
+    },
+    {
+      "scrollY": 1080,
+      "file": "scout/view-01.png"
+    }
+  ]
+}

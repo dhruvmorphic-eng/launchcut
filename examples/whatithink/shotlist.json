@@ -1,0 +1,250 @@
+{
+  "url": "https://whatithink.blog",
+  "product": "what i think_",
+  "cta": "whatithink.blog",
+  "audience": "People who want a fast, sourced take on the news",
+  "remember": "Quick takes on the news, every claim sourced",
+  "platform": "X and LinkedIn",
+  "style": "calm",
+  "fps": 60,
+  "brand": {
+    "bg": "#FFFFFF",
+    "ink": "#000000",
+    "muted": "#555555",
+    "accent": "#000000",
+    "font": "VT323"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "type": "screen",
+      "duration": 3.8,
+      "screen": "Home",
+      "action": "Push onto the masthead, cursor drifts toward the newest post",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "cursor": {
+          "x": 1500,
+          "y": 820
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.8,
+          "ms": 2800
+        },
+        {
+          "at": 0.7,
+          "do": "move",
+          "target": "text=I Built a Claude Code Plugin",
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "screen",
+      "duration": 4,
+      "screen": "Home, one post",
+      "action": "Zoom onto the 18-source post and its source badges",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "cursor": {
+          "x": 1300,
+          "y": 700
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": {
+            "x": 636,
+            "y": 400,
+            "w": 650,
+            "h": 185
+          },
+          "scale": 2,
+          "ms": 800
+        },
+        {
+          "at": 0.4,
+          "do": "move",
+          "target": "text=18 sources",
+          "ms": 1200
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "screen",
+      "duration": 1.9,
+      "screen": "Home -> post",
+      "action": "Click the post title",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "cursor": {
+          "x": 1250,
+          "y": 560
+        }
+      },
+      "actions": [
+        {
+          "at": 0.2,
+          "do": "click",
+          "target": "text=Whoever Wins AI",
+          "ms": 1000,
+          "zoom": 1.6
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "screen",
+      "duration": 4.7,
+      "screen": "Post page",
+      "action": "Read down the post with a slow scroll",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/posts/whoever-wins-ai-wins/",
+        "cursor": {
+          "x": 1400,
+          "y": 760
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.5,
+          "ms": 900
+        },
+        {
+          "at": 1,
+          "do": "scroll",
+          "to": 700,
+          "ms": 2600
+        },
+        {
+          "at": 1,
+          "do": "unzoom",
+          "ms": 1200
+        }
+      ],
+      "zoomScale": 1.48
+    },
+    {
+      "id": "s05",
+      "type": "screen",
+      "duration": 4.2,
+      "screen": "Post sources",
+      "action": "Land on the source list and zoom in",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/posts/whoever-wins-ai-wins/",
+        "scrollTo": "#sources",
+        "offset": 0.15,
+        "cursor": {
+          "x": 1450,
+          "y": 800
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "#sources",
+          "scale": 1.6,
+          "ms": 900
+        },
+        {
+          "at": 0.4,
+          "do": "move",
+          "target": "#sources",
+          "dx": 120,
+          "dy": 120,
+          "ms": 1300
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "screen",
+      "duration": 1.9,
+      "screen": "Home -> tag",
+      "action": "Click #ai",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "cursor": {
+          "x": 1100,
+          "y": 760
+        }
+      },
+      "actions": [
+        {
+          "at": 0.2,
+          "do": "click",
+          "target": "a[href='/tags/ai/'] >> nth=0",
+          "ms": 1000,
+          "zoom": 1.8
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "screen",
+      "duration": 4,
+      "screen": "Tag page",
+      "action": "Push onto the list of AI takes",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/tags/ai/",
+        "cursor": {
+          "x": 1350,
+          "y": 820
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.4,
+          "ms": 3000
+        },
+        {
+          "at": 0.5,
+          "do": "move",
+          "target": "text=Cursor Is Grok Build",
+          "ms": 1500
+        }
+      ],
+      "zoomScale": 1.58
+    },
+    {
+      "id": "s08",
+      "type": "endcard",
+      "duration": 5.5,
+      "screen": "End card",
+      "action": "Name, then the URL",
+      "text": "what i think_ / whatithink.blog",
+      "sound": ""
+    }
+  ],
+  "grade": "clean"
+}

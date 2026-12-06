@@ -1,0 +1,96 @@
+{
+  "generated": "2026-12-06T05:24:57.138Z",
+  "assets": [
+    {
+      "kind": "music",
+      "file": "music.wav",
+      "source": "launchcut scripts/music.mjs (calm, 104 BPM)",
+      "licence": "MIT",
+      "redistribute": true,
+      "bpm": 104
+    },
+    {
+      "kind": "sfx",
+      "files": [
+        "sfx/whoosh.wav",
+        "sfx/tick.wav",
+        "sfx/click.wav",
+        "sfx/riser.wav",
+        "sfx/hit.wav"
+      ],
+      "source": "synthesised by launchcut scripts/sfx.mjs",
+      "licence": "MIT",
+      "redistribute": true
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s01.mp4",
+      "source": "https://www.anthropic.com/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s02.mp4",
+      "source": "https://www.anthropic.com/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s03.mp4",
+      "source": "https://www.anthropic.com/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s04.mp4",
+      "source": "https://www.anthropic.com/claude-opus-5-5",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s05.mp4",
+      "source": "https://www.anthropic.com/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s06.mp4",
+      "source": "https://www.anthropic.com/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s07.mp4",
+      "source": "https://www.anthropic.com/constitution",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "logo",
+      "file": "scout/logo.png",
+      "source": "https://www.anthropic.com",
+      "licence": "the product's own logo, captured from its site",
+      "redistribute": false
+    },
+    {
+      "kind": "font",
+      "name": "Instrument Sans",
+      "source": "Google Fonts",
+      "licence": "SIL Open Font License (check the family's page)",
+      "redistribute": true
+    },
+    {
+      "kind": "font",
+      "name": "Source Serif 4",
+      "source": "Google Fonts",
+      "licence": "SIL Open Font License (check the family's page)",
+      "redistribute": true
+    }
+  ]
+}

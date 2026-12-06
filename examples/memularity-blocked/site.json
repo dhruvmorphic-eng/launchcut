@@ -1,0 +1,506 @@
+{
+  "url": "https://memularity.com/",
+  "origin": "https://memularity.com",
+  "title": "Persistent Memory for AI Agents via MCP · Memularity",
+  "description": "Explore Memularity, a shared memory layer for AI agents and LLMs, designed to carry useful context across conversations and compatible tools through MCP.",
+  "siteName": "Memularity",
+  "bodyBackground": "rgb(12, 12, 12)",
+  "bodyColor": "rgb(255, 255, 255)",
+  "fonts": {
+    "heading": "\"Fira Code\", ui-monospace, monospace",
+    "body": "\"Fira Code\", ui-monospace, monospace"
+  },
+  "colors": [
+    {
+      "color": "rgb(12, 12, 12)",
+      "weight": 185578
+    },
+    {
+      "color": "rgb(126, 126, 126)",
+      "weight": 97387
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "weight": 71926
+    },
+    {
+      "color": "rgb(228, 228, 228)",
+      "weight": 5421
+    },
+    {
+      "color": "rgb(138, 138, 138)",
+      "weight": 3092
+    },
+    {
+      "color": "rgb(189, 189, 189)",
+      "weight": 795
+    },
+    {
+      "color": "rgb(255, 245, 245)",
+      "weight": 564
+    },
+    {
+      "color": "rgb(0, 113, 227)",
+      "weight": 501
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Shared memory for AI agents and LLMs",
+      "box": {
+        "x": 450,
+        "y": 416,
+        "w": 634,
+        "h": 86
+      },
+      "selector": "body > main > div > div > section:nth-of-type(1) > h1"
+    },
+    {
+      "tag": "h2",
+      "text": "Why AI agents need persistent memory",
+      "box": {
+        "x": 437,
+        "y": 1381,
+        "w": 628,
+        "h": 96
+      },
+      "selector": "body > main > div > div > section:nth-of-type(3) > h2"
+    },
+    {
+      "tag": "h2",
+      "text": "AI memory guides",
+      "box": {
+        "x": 435,
+        "y": 1838,
+        "w": 627,
+        "h": 48
+      },
+      "selector": "body > main > div > div > section:nth-of-type(4) > h2"
+    },
+    {
+      "tag": "h2",
+      "text": "FAQ",
+      "box": {
+        "x": 437,
+        "y": 2210,
+        "w": 1048,
+        "h": 48
+      },
+      "selector": "body > main > section > h2"
+    }
+  ],
+  "interactive": [
+    {
+      "tag": "a",
+      "text": "Connect MCP",
+      "href": "#connect-mcp",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 450,
+        "y": 608,
+        "w": 163,
+        "h": 36
+      },
+      "selector": "body > main > div > div > section:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "why LLMs forget",
+      "href": "/blog/why-llms-forget/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 487,
+        "y": 1721,
+        "w": 126,
+        "h": 19
+      },
+      "selector": "body > main > div > div > section:nth-of-type(3) > p:nth-of-type(3) > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "AI memory, RAG and context windows",
+      "href": "/blog/ai-memory-vs-rag/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 689,
+        "y": 1721,
+        "w": 286,
+        "h": 19
+      },
+      "selector": "body > main > div > div > section:nth-of-type(3) > p:nth-of-type(3) > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "AI memory guides",
+      "href": "/blog/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 435,
+        "y": 1838,
+        "w": 346,
+        "h": 48
+      },
+      "selector": "body > main > div > div > section:nth-of-type(4) > h2 > a"
+    },
+    {
+      "tag": "a",
+      "text": "Memory vs RAG vs bigger context windows",
+      "href": "/blog/ai-memory-vs-rag/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 435,
+        "y": 1906,
+        "w": 627,
+        "h": 66
+      },
+      "selector": "body > main > div > div > section:nth-of-type(4) > ul > li:nth-of-type(1) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Why LLMs forget: a plain explanation of stateless models",
+      "href": "/blog/why-llms-forget/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 435,
+        "y": 1992,
+        "w": 627,
+        "h": 66
+      },
+      "selector": "body > main > div > div > section:nth-of-type(4) > ul > li:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Why every AI company wants to own your memory",
+      "href": "/blog/ai-memory-lock-in/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 435,
+        "y": 2078,
+        "w": 627,
+        "h": 66
+      },
+      "selector": "body > main > div > div > section:nth-of-type(4) > ul > li:nth-of-type(3) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Memularity home",
+      "href": "/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1293,
+        "y": 488,
+        "w": 204,
+        "h": 38
+      },
+      "selector": "body > main > div > aside > header > a"
+    },
+    {
+      "tag": "a",
+      "text": "Pricing",
+      "href": "/pricing/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1430,
+        "y": 579,
+        "w": 67,
+        "h": 21
+      },
+      "selector": "body > main > div > aside > header > nav > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "Blogs",
+      "href": "/blog/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1449,
+        "y": 645,
+        "w": 48,
+        "h": 21
+      },
+      "selector": "body > main > div > aside > header > nav > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "Get Started",
+      "href": "/#connect",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1349,
+        "y": 711,
+        "w": 148,
+        "h": 44
+      },
+      "selector": "body > main > div > aside > header > nav > a:nth-of-type(3)"
+    },
+    {
+      "tag": "summary",
+      "text": "What is Memularity?",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 437,
+        "y": 2279,
+        "w": 1048,
+        "h": 56
+      },
+      "selector": "body > main > section > div > details:nth-of-type(1) > summary"
+    },
+    {
+      "tag": "summary",
+      "text": "Which AI tools does it work with?",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 437,
+        "y": 2365,
+        "w": 1048,
+        "h": 56
+      },
+      "selector": "body > main > section > div > details:nth-of-type(2) > summary"
+    },
+    {
+      "tag": "summary",
+      "text": "Who can see my memories?",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 437,
+        "y": 2451,
+        "w": 1048,
+        "h": 56
+      },
+      "selector": "body > main > section > div > details:nth-of-type(3) > summary"
+    },
+    {
+      "tag": "summary",
+      "text": "What is persistent memory for AI agents?",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 437,
+        "y": 2537,
+        "w": 1048,
+        "h": 56
+      },
+      "selector": "body > main > section > div > details:nth-of-type(4) > summary"
+    },
+    {
+      "tag": "a",
+      "text": "Why LLMs forget",
+      "href": "/blog/why-llms-forget/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 453,
+        "y": 2675,
+        "w": 126,
+        "h": 19
+      },
+      "selector": "body > main > section > div > details:nth-of-type(4) > p:nth-of-type(2) > a"
+    },
+    {
+      "tag": "summary",
+      "text": "How is AI memory different from RAG?",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 437,
+        "y": 2623,
+        "w": 1048,
+        "h": 56
+      },
+      "selector": "body > main > section > div > details:nth-of-type(5) > summary"
+    },
+    {
+      "tag": "a",
+      "text": "Compare memory, RAG and context windows",
+      "href": "/blog/ai-memory-vs-rag/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 453,
+        "y": 2785,
+        "w": 328,
+        "h": 19
+      },
+      "selector": "body > main > section > div > details:nth-of-type(5) > p:nth-of-type(2) > a"
+    },
+    {
+      "tag": "summary",
+      "text": "What does MCP do for shared AI memory?",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 437,
+        "y": 2709,
+        "w": 1048,
+        "h": 56
+      },
+      "selector": "body > main > section > div > details:nth-of-type(6) > summary"
+    },
+    {
+      "tag": "a",
+      "text": "Read about shared memory across AI tools",
+      "href": "/blog/one-memory-across-every-tool/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 453,
+        "y": 2871,
+        "w": 336,
+        "h": 19
+      },
+      "selector": "body > main > section > div > details:nth-of-type(6) > p:nth-of-type(2) > a"
+    },
+    {
+      "tag": "a",
+      "text": "Blog",
+      "href": "/blog/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 435,
+        "y": 2851,
+        "w": 30,
+        "h": 20
+      },
+      "selector": "body > footer > nav > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "Articles",
+      "href": "/articles/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 479,
+        "y": 2851,
+        "w": 50,
+        "h": 20
+      },
+      "selector": "body > footer > nav > a:nth-of-type(2)"
+    },
+    {
+      "tag": "a",
+      "text": "Pricing",
+      "href": "/pricing/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 543,
+        "y": 2851,
+        "w": 46,
+        "h": 20
+      },
+      "selector": "body > footer > nav > a:nth-of-type(3)"
+    },
+    {
+      "tag": "a",
+      "text": "Contact",
+      "href": "https://cal.com/cnvrted",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 603,
+        "y": 2851,
+        "w": 52,
+        "h": 20
+      },
+      "selector": "body > footer > nav > a:nth-of-type(4)"
+    },
+    {
+      "tag": "a",
+      "text": "Privacy",
+      "href": "/privacy/",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1315,
+        "y": 2935,
+        "w": 49,
+        "h": 17
+      },
+      "selector": "body > footer > div > div > p > a:nth-of-type(1)"
+    },
+    {
+      "tag": "a",
+      "text": "Sitemap",
+      "href": "/sitemap.xml",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1375,
+        "y": 2935,
+        "w": 54,
+        "h": 17
+      },
+      "selector": "body > footer > div > div > p > a:nth-of-type(2)"
+    },
+    {
+      "tag": "button",
+      "text": "Light mode",
+      "href": "",
+      "external": false,
+      "risky": false,
+      "box": {
+        "x": 1441,
+        "y": 2922,
+        "w": 44,
+        "h": 44
+      },
+      "selector": "body > footer > div > div > button"
+    },
+    {
+      "tag": "a",
+      "text": "Cnvrted",
+      "href": "https://cnvrted.com",
+      "external": true,
+      "risky": false,
+      "box": {
+        "x": 498,
+        "y": 2990,
+        "w": 14,
+        "h": 14
+      },
+      "selector": "body > footer > p > a"
+    }
+  ],
+  "pageHeight": 3162,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "views": [
+    {
+      "scrollY": 0,
+      "file": "scout/view-00.png"
+    },
+    {
+      "scrollY": 1080,
+      "file": "scout/view-01.png"
+    },
+    {
+      "scrollY": 2160,
+      "file": "scout/view-02.png"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "generated": "2026-12-06T07:35:50.769Z",
+  "assets": [
+    {
+      "kind": "music",
+      "file": "music.wav",
+      "source": "launchcut scripts/music.mjs (calm, 104 BPM)",
+      "licence": "MIT",
+      "redistribute": true,
+      "bpm": 104.1
+    },
+    {
+      "kind": "sfx",
+      "files": [
+        "sfx/whoosh.wav",
+        "sfx/click.wav",
+        "sfx/riser.wav",
+        "sfx/hit.wav"
+      ],
+      "source": "synthesised by launchcut scripts/sfx.mjs",
+      "licence": "MIT",
+      "redistribute": true
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s01.mp4",
+      "source": "https://whatithink.blog/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s02.mp4",
+      "source": "https://whatithink.blog/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s03.mp4",
+      "source": "https://whatithink.blog/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s04.mp4",
+      "source": "https://whatithink.blog/posts/whoever-wins-ai-wins/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s05.mp4",
+      "source": "https://whatithink.blog/posts/whoever-wins-ai-wins/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s06.mp4",
+      "source": "https://whatithink.blog/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "recording",
+      "file": "takes/s07.mp4",
+      "source": "https://whatithink.blog/tags/ai/",
+      "licence": "screen recording of the product's public site, made for its own launch video",
+      "redistribute": false
+    },
+    {
+      "kind": "font",
+      "name": "VT323",
+      "source": "Google Fonts",
+      "licence": "SIL Open Font License (check the family's page)",
+      "redistribute": true
+    }
+  ]
+}

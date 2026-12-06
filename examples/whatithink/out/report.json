@@ -1,0 +1,32 @@
+{
+  "checked": "2026-12-06T07:39:17.653Z",
+  "rounds": [
+    {
+      "found": 4,
+      "fixed": [
+        "shots.s04.zoomScale = 1.48 (small-text)",
+        "shots.s07.zoomScale = 1.58 (small-text)"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "severity": "info",
+      "code": "small-text",
+      "shot": "s05",
+      "msg": "zoomed text is 5.3pt on a phone; a tighter zoom would crop it, so pick a shorter line to zoom on"
+    },
+    {
+      "severity": "info",
+      "code": "small-text",
+      "shot": "s07",
+      "msg": "zoomed text is 9pt on a phone; a tighter zoom would crop it, so pick a shorter line to zoom on"
+    },
+    {
+      "severity": "warn",
+      "code": "repeat",
+      "shot": "s02",
+      "msg": "looks like s01 (same page, same spot, same zoom)"
+    }
+  ]
+}

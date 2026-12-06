@@ -1,0 +1,279 @@
+{
+  "url": "https://www.anthropic.com",
+  "product": "Anthropic",
+  "cta": "anthropic.com",
+  "audience": "People following frontier AI and Claude",
+  "remember": "Anthropic builds frontier AI with safety first, and the latest Claude models are here",
+  "platform": "X and LinkedIn",
+  "style": "calm",
+  "fps": 60,
+  "brand": {
+    "bg": "#FAF9F5",
+    "ink": "#141413",
+    "muted": "#6B6A65",
+    "accent": "#141413",
+    "font": "Instrument Sans",
+    "headingFont": "Source Serif 4"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "type": "screen",
+      "duration": 4,
+      "screen": "Home hero",
+      "action": "Slow push onto the mission line",
+      "text": "",
+      "sound": "music in",
+      "setup": {
+        "path": "/",
+        "cursor": {
+          "x": 1500,
+          "y": 820
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": {
+            "x": 80,
+            "y": 60,
+            "w": 900,
+            "h": 120
+          },
+          "scale": 1.9,
+          "ms": 3400
+        },
+        {
+          "at": 0.8,
+          "do": "move",
+          "target": "h1",
+          "dx": 300,
+          "dy": 40,
+          "ms": 1500
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "screen",
+      "duration": 4,
+      "screen": "Model cards",
+      "action": "Cursor reads across the three new models",
+      "text": "Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=Introducing Claude Opus 5.5",
+        "offset": 0.4,
+        "cursor": {
+          "x": 900,
+          "y": 900
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "text=Introducing Claude Opus 5.5",
+          "scale": 1.6,
+          "ms": 900
+        },
+        {
+          "at": 0.2,
+          "do": "move",
+          "target": "text=Introducing Fable 5.2 and Mythos 5.2",
+          "ms": 900
+        },
+        {
+          "at": 1.3,
+          "do": "move",
+          "target": "text=Introducing Claude Opus 5.5",
+          "ms": 900
+        },
+        {
+          "at": 2.4,
+          "do": "move",
+          "target": "text=Introducing Claude Sonnet 5.5",
+          "ms": 900
+        }
+      ],
+      "zoomScale": 1.26,
+      "captionAt": "top"
+    },
+    {
+      "id": "s03",
+      "type": "screen",
+      "duration": 2,
+      "screen": "Home -> Opus 5.5",
+      "action": "Click Read announcement on Opus 5.5",
+      "text": "",
+      "sound": "click",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=Introducing Claude Opus 5.5",
+        "offset": 0.4,
+        "cursor": {
+          "x": 1300,
+          "y": 900
+        }
+      },
+      "actions": [
+        {
+          "at": 0.1,
+          "do": "click",
+          "target": "a[href=\"/claude-opus-5-5\"] >> visible=true >> nth=1",
+          "ms": 900,
+          "zoom": 1.9
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "screen",
+      "duration": 4.4,
+      "screen": "Opus 5.5 announcement",
+      "action": "Push onto the headline, then read down",
+      "text": "Introducing Claude Opus 5.5",
+      "sound": "",
+      "setup": {
+        "path": "/claude-opus-5-5",
+        "cursor": {
+          "x": 1500,
+          "y": 860
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": {
+            "x": 560,
+            "y": 470,
+            "w": 960,
+            "h": 170
+          },
+          "scale": 1.5,
+          "ms": 1600
+        },
+        {
+          "at": 1.8,
+          "do": "unzoom",
+          "ms": 900
+        },
+        {
+          "at": 1.8,
+          "do": "scroll",
+          "to": 520,
+          "ms": 2200
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "screen",
+      "duration": 3.6,
+      "screen": "Learn more",
+      "action": "Cursor sweeps the four pillars",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=The Anthropic Institute",
+        "offset": 0.55,
+        "cursor": {
+          "x": 300,
+          "y": 960
+        }
+      },
+      "actions": [
+        {
+          "at": 0.1,
+          "do": "move",
+          "target": "text=The Anthropic Institute",
+          "ms": 800
+        },
+        {
+          "at": 1,
+          "do": "move",
+          "target": "text=Claude's Constitution",
+          "ms": 800
+        },
+        {
+          "at": 1.9,
+          "do": "move",
+          "target": "text=Responsible scaling policy",
+          "ms": 800
+        },
+        {
+          "at": 2.8,
+          "do": "move",
+          "target": "text=Core views on AI safety",
+          "ms": 700
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "screen",
+      "duration": 2,
+      "screen": "Home -> Constitution",
+      "action": "Click Claude's Constitution",
+      "text": "",
+      "sound": "click",
+      "setup": {
+        "path": "/",
+        "scrollTo": "text=The Anthropic Institute",
+        "offset": 0.55,
+        "cursor": {
+          "x": 1500,
+          "y": 960
+        }
+      },
+      "actions": [
+        {
+          "at": 0.1,
+          "do": "click",
+          "target": "a[href=\"/constitution\"]",
+          "ms": 900,
+          "zoom": 1.7
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "screen",
+      "duration": 5,
+      "screen": "Constitution page",
+      "action": "Push onto the title and read",
+      "text": "",
+      "sound": "",
+      "setup": {
+        "path": "/constitution",
+        "cursor": {
+          "x": 1500,
+          "y": 860
+        }
+      },
+      "actions": [
+        {
+          "at": 0,
+          "do": "zoom",
+          "target": "h1",
+          "scale": 1.6,
+          "ms": 3200
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "endcard",
+      "duration": 5,
+      "screen": "End card",
+      "action": "Logo, then the URL",
+      "text": "Anthropic / anthropic.com",
+      "sound": "riser into hit"
+    }
+  ],
+  "grade": "clean"
+}
